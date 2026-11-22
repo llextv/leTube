@@ -101,11 +101,7 @@ The reason for using centralized power is mostly simplicity. I don't need a powe
 
 The ESP32 runs WLED.
 
-WLED is used to handle the addressable LEDs and the network communication.
-
-Official documentation:
-
-https://kno.wled.ge/
+You can find soft in /soft
 
 ---
 
@@ -129,17 +125,10 @@ The complete BOM is available here:
 
 # Project Files
 
-## KiCad
-
-The KiCad files are available here:
-
-* [PCB](assets/tube.kicad_pcb)
-* [Project](assets/tube.kicad_pro)
-* [Schematic](assets/tube.kicad_sch)
-
 ## CAD
 
 * [STEP model](cad/LeTube.step)
+* [Assembly model](cad\AssemblageLeTube.step)
 
 Usage of LeTube.step: this component is used for maintain the tube in horizontal position
 ---

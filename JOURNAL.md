@@ -390,3 +390,35 @@ Second pb: PCB --> I'm not using PCB in final project so ...
 Usage of LeTube.step: this component is used for maintain the tube in horizontal position
 
 **Total time spent: 30 minutes**
+
+
+## New response for change
+I received: 
+Hey there! Cool project idea! However, it needs more work.
+
+    You need to have a much neater wiring diagram, catering to each and every wire.
+    You need to have software for this project.
+    I see PCB ordering screenshots in your GitHub. Where are the files?
+    You need to have a full CAD assembly of the project. I only see a plus extruded, which doesn't tell me anything.
+
+This project has potential but a lot of missing pieces. Please elaborate more, and clearly, in your README and provide all the files! Best of luck!
+
+Wiring diagram are re-made:
+![alt text](images/tk.png)
+
+Software are here: ![alt text](images/soft.png) in /soft
+
+"I see PCB ordering screenshots in your GitHub. Where are the files?"
+
+*I'm NOT using PCB in final project !, pls check top doc*
+
+You need to have a full CAD assembly of the project. I only see a plus extruded, which doesn't tell me anything:
+Rework on it:
+![alt text](images/fus.png)
+
+Put all in assembly:
+![alt text](image.png)
+cad\AssemblageLeTube.step
+
+
+**Total time spent: 2 hours**
