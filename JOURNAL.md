@@ -449,4 +449,5 @@ Please, take responsibility for the mistakes made when the project was incorrect
 
 I know that the review process is complex and that you are all volunteers,for which I am truly grateful,but I urge you to put yourselves in my shoes and look at the situation from a broader perspective.
 
+![alt text](image-1.png)
 **Total time spent: 0.01 hours**
