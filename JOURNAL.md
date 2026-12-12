@@ -428,3 +428,25 @@ cad\AssemblageLeTube.step
 
 
 **Total time spent: 2 hours**
+
+## New response
+I received: 
+Hey, I love the idea of the project; however, there are some issues here -In the previous revisions and journals, I see a PCB, which is not there anymore
+
+    The link to the assembly in your README isn't working
+    Overall, the project is looking like buying stuff and putting it together, which is not the actual scope of Forge. Please update your project to align with Forge policies: refer to docs[https://forge.hackclub.com/docs/about-forge/FAQ]
+
+
+First thanks for your message !
+
+Honestly, I don’t know what to think anymore. This project was accepted, then funded, and subsequently rejected,leaving me with a negative balance in terms of funding. As a result, my other projects cannot be funded either. And now, I’m essentially being told that the project isn't up to standard? This is coming after 30 hours of work, following its initial acceptance; no one ever mentioned that it didn't align with the Forge guidelines, not during the six months I spent building, testing, and waiting.
+
+As for the assembly issue, that’s been resolved.
+
+Frankly, I’m gutted. I’ve put a good hundred hours into various Forge projects, and now I’m being told that—because of this one project—none of them will come to fruition.
+
+Please, take responsibility for the mistakes made when the project was incorrectly accepted, and let’s find a solution. When the project was first approved,and even during the subsequent reviews,there were no issues. If I had been told during the initial reviews, I could have either added the necessary features or simply moved on from the project,but now, it’s too late.
+
+I know that the review process is complex and that you are all volunteers,for which I am truly grateful,but I urge you to put yourselves in my shoes and look at the situation from a broader perspective.
+
+**Total time spent: 0.01 hours**

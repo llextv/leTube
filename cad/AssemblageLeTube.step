@@ -10,7 +10,7 @@ FILE_DESCRIPTION(
 
 FILE_NAME(
 /* name */ 'AssemblageLeTube.step',
-/* time_stamp */ '2026-11-22T21:42:48+01:00',
+/* time_stamp */ '2026-12-12T12:36:22+01:00',
 /* author */ (''),
 /* organization */ (''),
 /* preprocessor_version */ 'ST-DEVELOPER v20.2',
@@ -37,11 +37,11 @@ SHAPE_REPRESENTATION_RELATIONSHIP()
 );
 #15=CONTEXT_DEPENDENT_SHAPE_REPRESENTATION(#13,#2724);
 #16=CONTEXT_DEPENDENT_SHAPE_REPRESENTATION(#14,#2725);
-#17=NEXT_ASSEMBLY_USAGE_OCCURRENCE('LeTube v2:1','LeTube v2:1',
-'LeTube v2:1',#2730,#2731,'LeTube v2:1');
-#18=NEXT_ASSEMBLY_USAGE_OCCURRENCE('Aluminum profile 1020U v2:1',
-'Aluminum profile 1020U v2:1','Aluminum profile 1020U v2:1',#2730,#2732,
-'Aluminum profile 1020U v2:1');
+#17=NEXT_ASSEMBLY_USAGE_OCCURRENCE('LeTube:1','LeTube:1','LeTube:1',#2730,
+#2731,'LeTube:1');
+#18=NEXT_ASSEMBLY_USAGE_OCCURRENCE('Aluminum profile 1020U:1',
+'Aluminum profile 1020U:1','Aluminum profile 1020U:1',#2730,#2732,
+'Aluminum profile 1020U:1');
 #19=SHAPE_REPRESENTATION_RELATIONSHIP('SRR','None',#2727,#21);
 #20=SHAPE_REPRESENTATION_RELATIONSHIP('SRR','None',#2728,#22);
 #21=ADVANCED_BREP_SHAPE_REPRESENTATION('',(#27),#2711);
@@ -2825,28 +2825,27 @@ SOLID_ANGLE_UNIT()
 #2727=SHAPE_REPRESENTATION('',(#1695),#2711);
 #2728=SHAPE_REPRESENTATION('',(#1752),#2712);
 #2729=PRODUCT_DEFINITION_CONTEXT('part definition',#2740,'design');
-#2730=PRODUCT_DEFINITION('AssemblageLeTube','AssemblageLeTube v2',#2733,
-#2729);
-#2731=PRODUCT_DEFINITION('LeTube','LeTube v2',#2734,#2729);
+#2730=PRODUCT_DEFINITION('AssemblageLeTube','AssemblageLeTube',#2733,#2729);
+#2731=PRODUCT_DEFINITION('LeTube','LeTube',#2734,#2729);
 #2732=PRODUCT_DEFINITION('\X\C2\X\C1\X\D0\X\CD\X\B2\X\C4 1020\X\99',
-'Aluminum profile 1020U v2',#2735,#2729);
+'Aluminum profile 1020U',#2735,#2729);
 #2733=PRODUCT_DEFINITION_FORMATION('',$,#2742);
 #2734=PRODUCT_DEFINITION_FORMATION('',$,#2743);
 #2735=PRODUCT_DEFINITION_FORMATION('',$,#2744);
-#2736=PRODUCT_RELATED_PRODUCT_CATEGORY('AssemblageLeTube v2',
-'AssemblageLeTube v2',(#2742));
-#2737=PRODUCT_RELATED_PRODUCT_CATEGORY('LeTube v2','LeTube v2',(#2743));
-#2738=PRODUCT_RELATED_PRODUCT_CATEGORY('Aluminum profile 1020U v2',
-'Aluminum profile 1020U v2',(#2744));
+#2736=PRODUCT_RELATED_PRODUCT_CATEGORY('AssemblageLeTube',
+'AssemblageLeTube',(#2742));
+#2737=PRODUCT_RELATED_PRODUCT_CATEGORY('LeTube','LeTube',(#2743));
+#2738=PRODUCT_RELATED_PRODUCT_CATEGORY('Aluminum profile 1020U',
+'Aluminum profile 1020U',(#2744));
 #2739=APPLICATION_PROTOCOL_DEFINITION('international standard',
 'automotive_design',2009,#2740);
 #2740=APPLICATION_CONTEXT(
 'Core Data for Automotive Mechanical Design Process');
 #2741=PRODUCT_CONTEXT('part definition',#2740,'mechanical');
-#2742=PRODUCT('AssemblageLeTube','AssemblageLeTube v2',$,(#2741));
-#2743=PRODUCT('LeTube','LeTube v2',$,(#2741));
+#2742=PRODUCT('AssemblageLeTube','AssemblageLeTube',$,(#2741));
+#2743=PRODUCT('LeTube','LeTube',$,(#2741));
 #2744=PRODUCT('\X\C2\X\C1\X\D0\X\CD\X\B2\X\C4 1020\X\99',
-'Aluminum profile 1020U v2','Unknown',(#2741));
+'Aluminum profile 1020U','Unknown',(#2741));
 #2745=PRESENTATION_STYLE_ASSIGNMENT((#2747));
 #2746=PRESENTATION_STYLE_ASSIGNMENT((#2748));
 #2747=SURFACE_STYLE_USAGE(.BOTH.,#2749);
