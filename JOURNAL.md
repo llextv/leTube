@@ -469,4 +469,5 @@ nice project!! some fixes before i can approve:
 -> 360W is good
 -> ESP32 was alimented by USB Cable
 
+![alt text](image-2.png)
 **Total time spent: 0.01 hours**
