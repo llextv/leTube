@@ -103,6 +103,10 @@ The ESP32 runs WLED.
 
 You can find soft in /soft
 
+Source code:
+[WLEDSourceCode](soft\WledSourceCode.zip)
+
+
 ---
 
 # Hardware
@@ -119,7 +123,7 @@ Main components:
 
 The complete BOM is available here:
 
-[BOM.csv](BOM.csv)
+[BOM.csv](bom.csv)
 
 ---
 
@@ -137,7 +141,7 @@ Usage of LeTube.step: this component is used for maintain the tube in horizontal
 
 | Category           | Item                                        | Quantity | Unit Price (€) |    Total (€) | Notes                   |
 | ------------------ | ------------------------------------------- | -------: | -------------: | -----------: | ----------------------- |
-| Power Supply       | 12 V 600 W Switching Power Supply           |        1 |          35.99 |        35.99 | Main power supply       |
+| Power Supply       | 12 V 360 W Switching Power Supply           |        1 |          33.37 |        33.37 | Main power supply       |
 | Power Distribution | M6 Battery Bus Bar Power Distribution Block |        2 |           6.50 |        13.00 | 1 positive + 1 negative |
 | LED Profile        | Aluminium LED Profile, 0.5 m                |       20 |           2.55 |        51.00 | 10 m total              |
 | LED Strip          | WS2815 Addressable RGB LED Strip            |     10 m |          6.656 |        66.56 | 12 V                    |

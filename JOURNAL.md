@@ -451,3 +451,22 @@ I know that the review process is complex and that you are all volunteers,for wh
 
 ![alt text](image-1.png)
 **Total time spent: 0.01 hours**
+
+## New response (2)
+I received:
+nice project!! some fixes before i can approve:
+
+    the link to bom.csv in your readme is broken, please fix it!
+    bom.csv should use commas (,) instead of semicolons (;).
+    please include the source code for the project in the repo, not just the compiled binary!
+    600W might be overkill do you think? calculating the power draw from the datasheet gives ~250W, so a 360W Mean Well PSU will be plenty
+    you might need a level shifter to shift esp32 GPIO voltage to 12V
+
+
+-> bom.csv readme is repaired
+-> commas in bom.csv is fixed
+-> soft\WledSourceCode.zip
+-> 360W is good
+-> ESP32 was alimented by USB Cable
+
+**Total time spent: 0.01 hours**
